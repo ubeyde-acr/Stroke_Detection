@@ -7,7 +7,7 @@ import numpy as np
 # Define model architectures
 
 class MedrixNet(nn.Module):
-    def __init__(self, printtoggle):
+    def __init__(self, printtoggle=False):
         super().__init__()
 
         self.print = printtoggle
