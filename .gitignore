@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets & DICOM/PNG raw files (linked via external sources in README.md)
+stroke_dataset/
+external_test_dataset/
+*.dcm
+
+# Model weights & checkpoints
+*.pth
+*.pt
+*.ckpt
+model_weights/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
