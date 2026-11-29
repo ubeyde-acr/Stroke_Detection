@@ -32,6 +32,8 @@ Each **CBAM** block sequentially applies:
 1. **Channel Attention ($M_c$):** Combines global average-pooled and global max-pooled feature descriptors through a shared two-layer $1\times1$ convolutional bottleneck (reduction ratio $r=16$) to weight informative feature channels (*"what to focus on"*).
 2. **Spatial Attention ($M_s$):** Concatenates channel-wise mean and max projections and passes them through a $7\times7$ convolution + sigmoid gate to localize lesion regions (*"where to focus"*), storing spatial attention maps (`cbam3`, `cbam5`, `cbam7`) for clinical interpretability.
 
+**Stroke detection on brain CT with compact custom CNNs (MedrixNet, MedrixNet-AL). Teknofest 2025 AI in Health semifinalist.**
+
 ---
 
 ## 3. Datasets & Minority-Class Augmentation Pipeline
